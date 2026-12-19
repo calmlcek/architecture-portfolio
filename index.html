@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calvin Mlcek — Architecture</title>
+  <meta name="description" content="Calvin Mlcek, architecture student at The Ohio State University. Selected architectural projects, drawings and physical models from 2023 to 2026.">
+  <link rel="canonical" href="https://calvinmlcek.com/">
+  <meta property="og:title" content="Calvin Mlcek — Architecture">
+  <meta property="og:description" content="Calvin Mlcek, architecture student at The Ohio State University. Selected architectural projects, drawings and physical models from 2023 to 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://calvinmlcek.com/">
+  <meta property="og:image" content="https://calvinmlcek.com/images/share-home.jpg">
+  <link rel="icon" type="image/svg+xml" href="images/cm.svg">
+
+  <!-- Bootstrap first, then my styles -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top" class="home">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Main navigation -->
+  <header class="mainNav sticky-top">
+    <nav class="navbar container-fluid" aria-label="Main">
+      <a class="mainLogo" href="index.html">Calvin Mlcek</a>
+      <button class="menuToggle" type="button" aria-controls="mainMenu"
+              aria-expanded="true" aria-label="Hide navigation">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+      <div class="nav" id="mainMenu">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="projects/index.html">Projects</a>
+        <a href="about/index.html">About</a>
+        <a href="contact/index.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Arch Independent. Bootstrap handles touch, keyboard and fade transitions. -->
+    <section id="feature" class="carousel slide carousel-fade" aria-label="Arch Independent photographs"
+             aria-roledescription="carousel" data-bs-interval="9000" tabindex="0">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="images/steel-frame.webp" alt="Open studios and stairs in the steel frame model, lit from the side" width="1485" height="2228" class="img-fluid slidePhoto steel-frame" fetchpriority="high">
+        </div>
+        <div class="carousel-item">
+          <img src="images/garages.webp" alt="Hand-painted Arch Independent sign above the garage doors" width="1536" height="2304" class="img-fluid slidePhoto garages" loading="eager">
+        </div>
+        <div class="carousel-item">
+          <img src="images/classroom.webp" alt="Donated red chairs in the first classroom of the former flower shop" width="2200" height="1467" class="img-fluid slidePhoto classroom" loading="eager">
+        </div>
+        <div class="carousel-item">
+          <img src="images/stair.webp" alt="Sunlight falling across the steel stairs and perforated balcony railings" width="1536" height="2304" class="img-fluid slidePhoto stair" loading="eager">
+        </div>
+      </div>
+      <div class="featureContent frame container-fluid">
+        <h1><a href="projects/arch-independent.html">Arch Independent</a></h1>
+        <p>In a vacant flower shop on Kenny Road, a group of architecture students starts a school of their own. Fifteen years later, who gets to decide what they learn?</p>
+        <a class="line" href="projects/arch-independent.html">View project</a>
+      </div>
+      <div class="controls">
+        <button data-bs-target="#feature" data-bs-slide="prev" aria-label="Previous photograph">
+          <svg width="16" height="32" viewBox="0 0 16 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M15 2L2 16L15 30"/></svg>
+        </button>
+        <button data-bs-target="#feature" data-bs-slide="next" aria-label="Next photograph">
+          <svg width="16" height="32" viewBox="0 0 16 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 2L14 16L1 30"/></svg>
+        </button>
+      </div>
+      <div class="slidePicker">
+        <div class="carousel-indicators">
+        <button data-bs-target="#feature" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Steel frame"></button>
+        <button data-bs-target="#feature" data-bs-slide-to="1" aria-label="The garages"></button>
+        <button data-bs-target="#feature" data-bs-slide-to="2" aria-label="The first classroom"></button>
+        <button data-bs-target="#feature" data-bs-slide-to="3" aria-label="Exterior stair"></button>
+        </div>
+        <button id="playback" aria-label="Play slideshow" hidden>
+          <svg width="12" height="14" viewBox="0 0 12 14" fill="currentColor" aria-hidden="true">
+            <path class="play" d="M1 1L11 7L1 13Z"/>
+            <path class="pause" d="M2 1H5V13H2Z M8 1H11V13H8Z"/>
+          </svg>
+        </button>
+      </div>
+      <span class="visually-hidden" aria-live="polite" id="slideStatus"></span>
+    </section>
+
+    <!-- Introduction -->
+    <section class="container-fluid frame intro" aria-label="Introduction">
+      <div class="row justify-content-center">
+        <div class="col-md-10 col-xl-9">
+          <div class="statement">
+            <p>I am currently a fourth-year student at The Ohio State University pursuing a bachelor’s degree in architecture, where my academic work has explored concepts of design, material systems, and lived experiences. Architecture has strengthened the way I view design, and how it translates into the built environment.</p>
+            <p>I bring a collaborative, proactive mindset and a strong work ethic, and I am eager to apply my experience and design methods to meaningful projects that have a community impact.</p>
+          </div>
+          <a class="line" href="about/index.html">About me</a>
+        </div>
+      </div>
+    </section>
+    <section class="container-fluid frame">
+      <div class="rule d-flex align-items-baseline justify-content-between">
+        <h2>Selected work</h2>
+        <a class="line" href="projects/index.html">All projects</a>
+      </div>
+      <div class="row works">
+        <article class="col-md-6">
+          <a href="projects/co-linear-constructions.html" class="workLink">
+            <div class="crop co-linear-constructions"><img src="images/co-linear.webp" alt="Folded chipboard wedge resting above a curved base in raking light" width="1498" height="1832" class="img-fluid " loading="lazy"></div>
+            <div class="workText">
+              <h2>Co-Linear Constructions</h2>
+              <span>Physical Model</span>
+              <span>2023</span>
+            </div>
+          </a>
+        </article>
+        <article class="col-md-6">
+          <a href="projects/a-sense-of-stone.html" class="workLink">
+            <div class="crop a-sense-of-stone"><img src="images/stone-wall.webp" alt="A figure in red beside the curved wire mesh filled with stones" width="1498" height="1765" class="img-fluid " loading="lazy"></div>
+            <div class="workText">
+              <h2>A Sense of Stone</h2>
+              <span>Material Research</span>
+              <span>2026</span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="container-fluid frame">
+    <div class="footerLine d-flex flex-wrap align-items-center justify-content-between">
+      <a class="mainLogo" href="index.html">Calvin Mlcek</a>
+      <div class="footerLinks d-flex flex-wrap">
+        <a class="footerLink" href="mailto:mlcek.2@osu.edu">mlcek.2@osu.edu</a>
+        <a class="footerLink" href="https://www.linkedin.com/in/calvin-mlcek-565580387/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="footerLink" href="https://www.instagram.com/calvin_mlcek_architecture/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+      <a class="footerLink" href="#top">Back to top</a>
+    </div>
+  </footer>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
