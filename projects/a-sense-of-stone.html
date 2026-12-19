@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Sense of Stone | Calvin Mlcek</title>
+  <meta name="description" content="From a distance, the walls appear solid. Up close, a wire grid holds each stone in place and lets light through the gaps.">
+  <link rel="canonical" href="https://calvinmlcek.com/projects/a-sense-of-stone.html">
+  <meta property="og:title" content="A Sense of Stone | Calvin Mlcek">
+  <meta property="og:description" content="From a distance, the walls appear solid. Up close, a wire grid holds each stone in place and lets light through the gaps.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://calvinmlcek.com/projects/a-sense-of-stone.html">
+  <meta property="og:image" content="https://calvinmlcek.com/images/share-a-sense-of-stone.jpg">
+  <link rel="icon" type="image/svg+xml" href="../images/cm.svg">
+
+  <!-- Bootstrap first, then my styles -->
+  <link rel="stylesheet" href="../css/bootstrap.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="top" class="project">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Main navigation -->
+  <header class="mainNav sticky-top">
+    <nav class="navbar container-fluid" aria-label="Main">
+      <a class="mainLogo" href="../index.html">Calvin Mlcek</a>
+      <button class="menuToggle" type="button" aria-controls="mainMenu"
+              aria-expanded="true" aria-label="Hide navigation">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+      <div class="nav" id="mainMenu">
+        <a href="../index.html">Home</a>
+        <a href="../projects/index.html" aria-current="true">Projects</a>
+        <a href="../about/index.html">About</a>
+        <a href="../contact/index.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <article class="container-fluid frame">
+      <header class="projectHeading row gy-4">
+        <div class="col-lg-7">
+          <h1>A Sense of Stone</h1>
+          <p class="details">Material Research &nbsp; / &nbsp; ARCH 3420 &nbsp; / &nbsp; 2026</p>
+        </div>
+        <div class="col-lg-5"><p class="leadText">From a distance, the walls appear solid. Up close, a wire grid holds each stone in place and lets light through the gaps.</p></div>
+      </header>
+      <div class="row story align-items-center">
+        <figure class="col-md-6">
+          <button class="enlarge" type="button" aria-label="Enlarge image — Walking alongside the gabion wall"><img src="../images/stone-wall.webp" alt="A figure in red beside the curved wire mesh filled with stones" width="1498" height="1765" class="img-fluid " fetchpriority="high"></button>
+          <figcaption>Walking alongside the gabion wall</figcaption>
+        </figure>
+        <div class="col-md-5 offset-md-1">
+                  <section class="mb-5 projectNote">
+          <h2>Within reach</h2>
+          <p>The path curves between two stone walls. At its narrowest point, visitors pass within arm’s reach of the mesh. Moving along the curve changes how much light comes through the wall.</p>
+        </section>
+                  <figure class="col-12">
+          <button class="enlarge" type="button" aria-label="Enlarge image — The curving path from above"><img src="../images/stone-path.webp" alt="Overhead view of the curving walkway between two stone walls" width="1498" height="1032" class="img-fluid " loading="lazy"></button>
+          <figcaption>The curving path from above</figcaption>
+        </figure>
+        </div>
+        <figure class="col-12">
+          <button class="enlarge" type="button" aria-label="Enlarge image — Section through the enclosures and stair"><img src="../images/stone-section.webp" alt="Section through the stone enclosures, terraces and stair" width="1498" height="766" class="img-fluid " loading="lazy"></button>
+          <figcaption>Section through the enclosures and stair</figcaption>
+        </figure>
+        <figure class="col-md-6">
+          <button class="enlarge" type="button" aria-label="Enlarge image — Roof and lower level plans"><img src="../images/stone-plans.webp" alt="Roof and lower level plans of the stone walls and terraces" width="1498" height="1765" class="img-fluid " loading="lazy"></button>
+          <figcaption>Roof and lower level plans</figcaption>
+        </figure>
+        <figure class="col-md-5 offset-md-1">
+          <button class="enlarge" type="button" aria-label="Enlarge image — At the edge of the terrace"><img src="../images/stone-terrace.webp" alt="Model figures sitting on the terrace edge" width="1498" height="865" class="img-fluid " loading="lazy"></button>
+          <figcaption>At the edge of the terrace</figcaption>
+        </figure>
+      </div>
+      <nav class="nextProject d-flex justify-content-between align-items-end gap-4 flex-wrap" aria-label="More projects">
+        <a class="line" href="index.html">All projects</a>
+        <a href="hidden-cohabitation.html"><span class="label d-block">Next project</span>Hidden Cohabitation</a>
+      </nav>
+    </article>
+
+    <!-- Image viewer -->
+    <dialog id="imageViewer" aria-label="Enlarged project photographs and drawings">
+      <div class="viewerTop d-flex justify-content-between align-items-center">
+        <span id="photoNumber"></span><button id="closePhoto" autofocus>Close</button>
+      </div>
+      <div id="largePhoto"></div>
+      <div class="viewerBottom">
+        <button id="prevPhoto" aria-label="Previous image"><svg width="35" height="20" viewBox="0 0 35 20" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M1 10H34 M25 2L34 10L25 18"/></svg></button>
+        <p id="photoCaption" aria-live="polite"></p>
+        <button id="nextPhoto" aria-label="Next image"><svg width="35" height="20" viewBox="0 0 35 20" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M1 10H34 M25 2L34 10L25 18"/></svg></button>
+      </div>
+    </dialog>
+  </main>
+
+  <!-- Footer -->
+  <footer class="container-fluid frame">
+    <div class="footerLine d-flex flex-wrap align-items-center justify-content-between">
+      <a class="mainLogo" href="../index.html">Calvin Mlcek</a>
+      <div class="footerLinks d-flex flex-wrap">
+        <a class="footerLink" href="mailto:mlcek.2@osu.edu">mlcek.2@osu.edu</a>
+        <a class="footerLink" href="https://www.linkedin.com/in/calvin-mlcek-565580387/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="footerLink" href="https://www.instagram.com/calvin_mlcek_architecture/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+      <a class="footerLink" href="#top">Back to top</a>
+    </div>
+  </footer>
+  <script src="../js/bootstrap.bundle.min.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

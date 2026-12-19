@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hidden Grounds | Calvin Mlcek</title>
+  <meta name="description" content="A street-facing café, a concealed speakeasy and a small residence share a narrow urban site. The stair between them leads from the open counter to the more private rooms above.">
+  <link rel="canonical" href="https://calvinmlcek.com/projects/hidden-grounds.html">
+  <meta property="og:title" content="Hidden Grounds | Calvin Mlcek">
+  <meta property="og:description" content="A street-facing café, a concealed speakeasy and a small residence share a narrow urban site. The stair between them leads from the open counter to the more private rooms above.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://calvinmlcek.com/projects/hidden-grounds.html">
+  <meta property="og:image" content="https://calvinmlcek.com/images/share-hidden-grounds.jpg">
+  <link rel="icon" type="image/svg+xml" href="../images/cm.svg">
+
+  <!-- Bootstrap first, then my styles -->
+  <link rel="stylesheet" href="../css/bootstrap.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="top" class="project">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Main navigation -->
+  <header class="mainNav sticky-top">
+    <nav class="navbar container-fluid" aria-label="Main">
+      <a class="mainLogo" href="../index.html">Calvin Mlcek</a>
+      <button class="menuToggle" type="button" aria-controls="mainMenu"
+              aria-expanded="true" aria-label="Hide navigation">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+      <div class="nav" id="mainMenu">
+        <a href="../index.html">Home</a>
+        <a href="../projects/index.html" aria-current="true">Projects</a>
+        <a href="../about/index.html">About</a>
+        <a href="../contact/index.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <article class="container-fluid frame">
+      <header class="projectHeading row gy-4">
+        <div class="col-lg-7">
+          <h1>Hidden Grounds</h1>
+          <p class="details">Café and Residence &nbsp; / &nbsp; ARCH 3410 &nbsp; / &nbsp; 2025</p>
+        </div>
+        <div class="col-lg-5"><p class="leadText">A street-facing café, a concealed speakeasy and a small residence share a narrow urban site. The stair between them leads from the open counter to the more private rooms above.</p></div>
+      </header>
+      <div class="row story align-items-center">
+        <figure class="col-12">
+          <button class="enlarge" type="button" aria-label="Enlarge image — Approach to the café">
+            <img src="../images/hidden-grounds.webp" alt="A curved canopy marks the café entrance between two tall walls" width="1510" height="728" class="img-fluid" fetchpriority="high">
+          </button>
+          <figcaption>Approach to the café</figcaption>
+        </figure>
+        <figure class="col-md-6">
+          <button class="enlarge" type="button" aria-label="Enlarge image — Section through the residence and terrace">
+            <img src="../images/grounds-section.webp" alt="A stair connects the garage and residence to the planted terrace above" width="746" height="351" class="img-fluid" loading="lazy">
+          </button>
+          <figcaption>Section through the residence and terrace</figcaption>
+        </figure>
+        <figure class="col-md-6">
+          <button class="enlarge" type="button" aria-label="Enlarge image — Floor plans from the residence to the upper lounges">
+            <img src="../images/grounds-plans.webp" alt="Three plans of the dwelling, café, bar and upper lounges" width="1088" height="646" class="img-fluid" loading="lazy">
+          </button>
+          <figcaption>Floor plans from the residence to the upper lounges</figcaption>
+        </figure>
+        <section class="col-md-9 col-lg-7 mx-auto projectNote">
+          <h2>From morning to midnight</h2>
+          <p>Daylight falls across the café counter from the courtyard. At night, the bar sits behind high walls, with a strip of light along the shelves. The two spaces share a footprint, but only one gives itself away from the street.</p>
+        </section>
+        <figure class="col-md-6">
+          <button class="enlarge" type="button" aria-label="Enlarge image — The café at 9:30 a.m.">
+            <img src="../images/grounds-cafe.webp" alt="The lit café counter and seating beside an open courtyard in the morning" width="868" height="382" class="img-fluid" loading="lazy">
+          </button>
+          <figcaption>The café at 9:30 a.m.</figcaption>
+        </figure>
+        <figure class="col-md-6">
+          <button class="enlarge" type="button" aria-label="Enlarge image — The speakeasy at 12:30 a.m.">
+            <img src="../images/grounds-lounge.webp" alt="An overhead view of the sunken bar and tables at night" width="868" height="380" class="img-fluid" loading="lazy">
+          </button>
+          <figcaption>The speakeasy at 12:30 a.m.</figcaption>
+        </figure>
+      </div>
+      <nav class="nextProject d-flex justify-content-between align-items-end gap-4 flex-wrap" aria-label="More projects">
+        <a class="line" href="index.html">All projects</a>
+        <a href="tube-town.html"><span class="label d-block">Next project</span>Tube Town</a>
+      </nav>
+    </article>
+
+    <!-- Image viewer -->
+    <dialog id="imageViewer" aria-label="Enlarged project photographs and drawings">
+      <div class="viewerTop d-flex justify-content-between align-items-center">
+        <span id="photoNumber"></span><button id="closePhoto" autofocus>Close</button>
+      </div>
+      <div id="largePhoto"></div>
+      <div class="viewerBottom">
+        <button id="prevPhoto" aria-label="Previous image"><svg width="35" height="20" viewBox="0 0 35 20" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M1 10H34 M25 2L34 10L25 18"/></svg></button>
+        <p id="photoCaption" aria-live="polite"></p>
+        <button id="nextPhoto" aria-label="Next image"><svg width="35" height="20" viewBox="0 0 35 20" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M1 10H34 M25 2L34 10L25 18"/></svg></button>
+      </div>
+    </dialog>
+  </main>
+
+  <!-- Footer -->
+  <footer class="container-fluid frame">
+    <div class="footerLine d-flex flex-wrap align-items-center justify-content-between">
+      <a class="mainLogo" href="../index.html">Calvin Mlcek</a>
+      <div class="footerLinks d-flex flex-wrap">
+        <a class="footerLink" href="mailto:mlcek.2@osu.edu">mlcek.2@osu.edu</a>
+        <a class="footerLink" href="https://www.linkedin.com/in/calvin-mlcek-565580387/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="footerLink" href="https://www.instagram.com/calvin_mlcek_architecture/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+      <a class="footerLink" href="#top">Back to top</a>
+    </div>
+  </footer>
+  <script src="../js/bootstrap.bundle.min.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
